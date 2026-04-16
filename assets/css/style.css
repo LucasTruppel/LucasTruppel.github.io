@@ -5,6 +5,15 @@
 }
 
 :root {
+  --bg: #f9f9f9;
+  --surface: #ffffff;
+  --border: #e0e0e0;
+  --text: #1a1a1a;
+  --muted: #666;
+  --accent: #5a48e8;
+}
+
+[data-theme="dark"] {
   --bg: #0f0f0f;
   --surface: #1a1a1a;
   --border: #2a2a2a;
@@ -145,6 +154,28 @@ section h2 {
 .card p {
   font-size: 0.875rem;
   color: var(--muted);
+}
+
+/* ── Theme toggle ────────────────────────────────── */
+
+.theme-toggle {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--muted);
+  transition: border-color 0.15s, color 0.15s;
+  line-height: 1;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--text);
 }
 
 /* ── Footer ──────────────────────────────────────── */
