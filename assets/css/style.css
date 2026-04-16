@@ -41,9 +41,9 @@ a:hover {
 
 main {
   flex: 1;
-  max-width: 680px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 5rem 1.5rem 3rem;
+  padding: 5rem 2rem 3rem;
 }
 
 /* ── Hero ────────────────────────────────────────── */
@@ -68,7 +68,10 @@ main {
 .hero .bio {
   font-size: 1rem;
   color: var(--text);
-  max-width: 520px;
+}
+
+.hero .bio + .bio {
+  margin-top: 1rem;
 }
 
 /* ── Links ───────────────────────────────────────── */
